@@ -19,10 +19,10 @@ With no numbers supplied, the visualizer sorts a built-in sample. You can provid
 
 ## Project files
 
-- `bubble_sort.py` ? command-line visualizer and sorting function.
-- `wireframe.png` ? screen concept for the terminal output.
-- `test_cases.pdf` ? expected results and useful edge cases.
-- `project_notes.docx` ? short project brief and suggested lab workflow.
+- `bubble_sort.py` - command-line visualizer and sorting function.
+- `wireframe.png` - screen concept for the terminal output.
+- `test_cases.pdf` - expected results and useful edge cases.
+- `project_notes.docx` - short project brief and suggested lab workflow.
 
 ## Algorithm
 
